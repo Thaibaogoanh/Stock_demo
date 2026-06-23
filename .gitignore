@@ -1,0 +1,17 @@
+target/
+.mvn/apache-maven-*/
+.idea/
+.vscode/
+*.iml
+*.log
+.env
+.DS_Store
+data/
+recordings/
+benchmark-results/
+node*/
+hs_err_pid*
+replay_pid*
+
+.fake
+.agents/
